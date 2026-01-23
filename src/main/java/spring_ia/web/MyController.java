@@ -8,7 +8,7 @@ public class MyController {
 
   private final ChatClient chatClient;
 
-  public MyController(ChatClient chatClient) {
-    this.chatClient = chatClient;
+  public MyController(ChatClient.Builder chatClientBuilder) {
+    this.chatClient = chatClientBuilder.build();
   }
 }
